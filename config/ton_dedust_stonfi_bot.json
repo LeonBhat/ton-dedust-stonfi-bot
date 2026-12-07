@@ -1,0 +1,7 @@
+{
+  "package": "ton-dedust-stonfi-bot",
+  "target": "TON Blockchain DeDust & STON.fi Jetton Sniper & Copy Bot",
+  "version": "v2.6.0",
+  "arch": "x86_64",
+  "salt": "7989aa"
+}
